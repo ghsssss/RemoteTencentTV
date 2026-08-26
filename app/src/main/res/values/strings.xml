@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">腾讯视频遥控器外壳</string>
+    <string name="settings">设置</string>
+    <string name="open_app">打开腾讯视频HD</string>
+    <string name="install_apk">安装APK</string>
+    <string name="accessibility_desc">把遥控器的「菜单键」映射为播放/暂停；可选把「上/下方向键」映射为音量加减。导航仍由腾讯视频自身处理。</string>
+</resources>

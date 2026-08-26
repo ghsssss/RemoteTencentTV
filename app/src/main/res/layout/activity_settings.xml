@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="48dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:text="设置"
+        android:textSize="28sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="32dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <EditText
+        android:id="@+id/et_package"
+        android:hint="目标包名"
+        android:textSize="20sp"
+        android:minWidth="480dp"
+        android:minHeight="64dp"
+        android:inputType="text"
+        android:layout_marginBottom="28dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/sw_helper"
+        android:text="启用遥控器按键助手"
+        android:textSize="20sp"
+        android:minHeight="56dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/sw_menu"
+        android:text="菜单键 → 播放/暂停"
+        android:textSize="20sp"
+        android:minHeight="56dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/sw_volume"
+        android:text="上/下方向键 → 音量（会占用上下导航）"
+        android:textSize="20sp"
+        android:minHeight="56dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <Button
+        android:id="@+id/btn_save"
+        android:text="保存并开启无障碍"
+        android:textSize="22sp"
+        android:minWidth="360dp"
+        android:minHeight="64dp"
+        android:layout_marginTop="32dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>
